@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Generator"
+  short_description: "Extract project philosophy via guided dialogue"
+  default_prompt: "Use $vibe-generator in Plan Mode to help me extract a project philosophy framework before implementation."
